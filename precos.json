@@ -1,0 +1,83 @@
+{
+  "_aviso": "Itens 'exemplo' em _origem NÃO têm fonte. Itens 'referencia' vêm de anúncios de varejo: são TETO de revenda, não o que a empresa recupera. Detalhes em _referencias.",
+  "fator_repasse": 1.0,
+  "ram_brl_por_gb": {
+    "DDR3": 5.0,
+    "DDR4": 38.0,
+    "DDR5": 25.0,
+    "outro": 3.0
+  },
+  "ssd_brl_por_gb": 0.15,
+  "hdd_brl_por_gb": 0.05,
+  "cpu_brl": 80.0,
+  "gpu_dedicada_brl": 300.0,
+  "bateria_brl": 50.0,
+  "reciclagem_placa_mae_brl": 25.0,
+  "reciclagem_outros_brl": 5.0,
+  "fator_valor_atencao": 0.5,
+  "limites": {
+    "disco_horas_max": 40000,
+    "hdd_horas_max": 30000,
+    "ssd_desgaste_max_pct": 80,
+    "bateria_saude_min_pct": 60,
+    "ram_min_gb_reuso": 4,
+    "gpu_temp_max_c": 90
+  },
+  "co2_g_por_gb": {
+    "RAM": {
+      "min": 63,
+      "max": 65
+    },
+    "SSD": {
+      "min": 6.21,
+      "max": 160
+    },
+    "HDD": {
+      "min": 1.33,
+      "max": 7.11
+    }
+  },
+  "_origem": {
+    "ram_brl_por_gb.DDR4": "referencia",
+    "ram_brl_por_gb.DDR3": "exemplo",
+    "ram_brl_por_gb.DDR5": "exemplo",
+    "ram_brl_por_gb.outro": "exemplo",
+    "ssd_brl_por_gb": "exemplo",
+    "hdd_brl_por_gb": "exemplo",
+    "cpu_brl": "exemplo",
+    "gpu_dedicada_brl": "exemplo",
+    "bateria_brl": "exemplo",
+    "reciclagem_placa_mae_brl": "exemplo",
+    "reciclagem_outros_brl": "exemplo",
+    "fator_repasse": "exemplo"
+  },
+  "_referencias": [
+    {
+      "item": "ram_brl_por_gb.DDR4",
+      "descricao": "Memória Samsung 16 GB DDR4-2666 ECC RDIMM, anunciada como retirada de servidor Dell: R$ 611,10, ou R$ 38,19 por GB",
+      "fonte": "https://www.kabum.com.br/produto/1059832/memoria-samsung-16gb-ddr4-2666mhz-ecc-registered-rdimm-pc4-21300",
+      "consultado_em": "2026-10-16",
+      "observacao": "1 único anúncio de varejo. É preço de venda ao consumidor (teto), não o que uma recicladora ou ITAD paga. O mercado de memória está com preços elevados em 2026."
+    }
+  ],
+  "_fontes_co2": [
+    {
+      "item": "RAM",
+      "valor_g_por_gb": "63 a 65",
+      "fonte": "arXiv 2306.13177 (65 gCO2/GB, relatórios de fabricantes) e arXiv 2504.18980 (63 gCO2e/GB, DDR4 10 nm)"
+    },
+    {
+      "item": "SSD",
+      "valor_g_por_gb": "6,21 a 160",
+      "fonte": "arXiv 2306.13177 (6,21), arXiv 2504.18980 (26,7 para TLC 512 GB) e Tannu e Nair, arXiv 2207.10793 (0,16 kgCO2/GB, citado por Blocks & Files). Faixa de 25 vezes entre fontes."
+    },
+    {
+      "item": "HDD",
+      "valor_g_por_gb": "1,33 a 7,11",
+      "fonte": "arXiv 2306.13177 (1,33) e arXiv 2504.18980 (7,11 para 3,5 pol., 1 TB)"
+    },
+    {
+      "observacao": "Carbono incorporado na FABRICAÇÃO. 'CO2 evitado' supõe que a peça reutilizada evita fabricar uma nova equivalente: é uma hipótese, não uma medição. CPU, GPU e placa-mãe ficam de fora (sem fator por GB)."
+    }
+  ]
+}
